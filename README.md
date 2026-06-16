@@ -2,6 +2,8 @@
 
 Let's be FRIENDS :)
 
-Game Developer / Software Engineering / 3D Artist / Anime Illustrator / Graphic Designer / Arduino / Photography
+Game Developer / Software Engineering / 3D / Arduino / Photography
 
-**Current project** : Codex - RUN game (Project Thinkbox) ( *DISCONTINUE* )
+## Check out my other SCM profiles 
+
+[Codeberg](https://codeberg.org/reymoje_tech)
